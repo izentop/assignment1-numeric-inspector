@@ -27,7 +27,7 @@ section .bss
 section .text
 global main
 main:
-    mov rbp, rsp
+mov rbp, rsp
 
     movzx rax, byte [byte_value]
     movzx rbx, word [word_value]
